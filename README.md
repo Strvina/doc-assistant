@@ -191,3 +191,7 @@ same on every pull request (mypy in strict mode: every function typed); tests us
 never call real APIs.
 Workflow: [docs/WORKFLOW.md](docs/WORKFLOW.md) · deployment (free demo or your own server with HTTPS, a password, n8n and nightly backups): [docs/DEPLOY.md](docs/DEPLOY.md) ·
 roadmap: [docs/PLAN.md](docs/PLAN.md).
+
+## Author
+
+Built by **Vladimir Ničić**, AI engineer and full-stack developer from Niš, Serbia. The case study, and AI assistants built for your own company: [nicic.dev](https://nicic.dev/en/projects/doc-assistant).
